@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  margin: 0;
+}
+
+/* Sidebar */
+#sidebar {
+  width: 250px;
+  background: #f0f0f0;
+  padding: 10px;
+  border-right: 1px solid #ccc;
+}
+
+#films {
+  list-style: none;
+  padding: 0;
+}
+
+.film.item {
+  padding: 8px;
+  cursor: pointer;
+  border-bottom: 1px solid #ddd;
+}
+
+.film.item:hover {
+  background: #ddd;
+}
+
+.sold-out {
+  color: gray;
+  text-decoration: line-through;
+}
+
+.delete-btn {
+  float: right;
+  background: red;
+  color: #fff;
+  border: none;
+  padding: 2px 5px;
+  cursor: pointer;
+}
+
+/* Movie details */
+#main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+#poster {
+  max-width: 300px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+#buy-ticket {
+  background: #28a745;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#buy-ticket:disabled {
+  background: gray;
+  cursor: not-allowed;
+}

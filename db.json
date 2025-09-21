@@ -1,0 +1,46 @@
+{
+  "films": [
+    {
+      "id": "1",
+      "title": "The Giant Gila Monster",
+      "runtime": "108",
+      "capacity": 50,
+      "showtime": "04:00PM",
+      "tickets_sold": 0,
+      "description": "A giant lizard terrorizes a rural Texas community and a heroic teenager attempts to destroy the creature.",
+      "poster": "https://www.gstatic.com/tv/thumb/v22vodart/2157/p2157_v_v8_ab.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Manos: The Hands Of Fate",
+      "runtime": "118",
+      "capacity": 50,
+      "showtime": "06:45PM",
+      "tickets_sold": 0,
+      "description": "A family gets lost on the road and stumbles upon a hidden, underground, devil-worshiping cult led by the fearsome Master and his servant Torgo.",
+      "poster": "https://www.gstatic.com/tv/thumb/v22vodart/47781/p47781_v_v8_ac.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Rocky",
+      "runtime": "204",
+      "capacity": 50,
+      "showtime" : "07:00pm",
+      "tickets_sold" : 0,
+      "description" : "This is an underdog story about rocky balboa,a small time boxer from philadelphia who gets a one in a lifetime shot to,fight the worlds heavy weight champion Apollo Creed",
+      "poster": "https://imgc.allpostersimages.com/img/posters/rocky-movie-poster_u-l-q1rkpw60.jpg?artHeight=550&artPerspective=y&artWidth=550&background=ffffff"
+},
+{
+    "id": "3",
+      "title": "Raiders",
+      "runtime": "99",
+      "capacity": 50,
+      "showtime" : "09:00pm",
+      "tickets_sold" : 0,
+      "description" : "This is a Story of the Greatest Fan Film Ever Made, which follows three childhood friends who spent seven years remaking the movie Raiders of the Lost Ark.",
+      "poster": "https://imgc.allpostersimages.com/img/posters/raiders-of-the-lost-ark-1981-directed-by-steven-spielberg_u-l-q1e4urs0.jpg?artHeight=550&artPerspective=n&artWidth=550&background=ffffff"
+}
+
+  ],
+  "tickets": []
+}
